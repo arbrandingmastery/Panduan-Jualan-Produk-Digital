@@ -1,0 +1,995 @@
+﻿<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DARI NOL KE JUTAAN — Ahmad Rosidi | BRANDING AR MASTERY</title>
+  <meta name="description" content="DARI NOL KE JUTAAN — Panduan Jualan Produk Digital untuk Pemula Tanpa Modal & Tanpa Website (versi web)." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg: #ffffff;
+      --text: #0f172a;      /* slate-900 */
+      --muted:#475569;     /* slate-600 */
+      --muted2:#64748b;    /* slate-500 */
+      --card:#ffffff;
+      --border: rgba(2, 6, 23, .10);
+      --shadow: 0 16px 45px rgba(2,6,23,.08);
+
+      --green1:#22c55e;
+      --green2:#16a34a;
+      --green3:#86efac;
+
+      --radius: 18px;
+      --radius2: 26px;
+      --max: 1020px;
+    }
+    *{ box-sizing:border-box; }
+    html,body{ height:100%; }
+    body{
+      margin:0;
+      font-family:"Plus Jakarta Sans", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(900px 520px at 18% -8%, rgba(34,197,94,.22), transparent 58%),
+        radial-gradient(780px 520px at 82% 0%, rgba(134,239,172,.22), transparent 60%),
+        linear-gradient(180deg, #ffffff 0%, #f6fff8 40%, #ffffff 100%);
+      overflow-x:hidden;
+    }
+    a{ color:inherit; text-decoration:none; }
+    .container{ max-width:var(--max); margin:0 auto; padding:0 18px; }
+
+    /* Topbar */
+    .topbar{
+      position:sticky; top:0; z-index:50;
+      background: rgba(255,255,255,.78);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(2,6,23,.08);
+    }
+    .topbar .row{
+      display:flex; align-items:center; justify-content:space-between;
+      gap:14px; padding:12px 0;
+    }
+    .brand{
+      display:flex; align-items:center; gap:10px;
+      min-width: 220px;
+    }
+    .logo{
+      width:38px; height:38px; border-radius:14px;
+      background:
+        radial-gradient(circle at 30% 25%, rgba(255,255,255,.75), transparent 55%),
+        linear-gradient(135deg, rgba(34,197,94,1), rgba(22,163,74,1));
+      box-shadow: 0 14px 30px rgba(34,197,94,.22);
+      border:1px solid rgba(2,6,23,.08);
+      flex: 0 0 auto;
+    }
+    .brand strong{ font-weight:900; letter-spacing:.2px; }
+    .brand small{ display:block; color:var(--muted2); font-weight:700; margin-top:1px; }
+
+    .nav{
+      display:flex; gap:8px; align-items:center;
+      overflow:auto; padding-bottom:2px;
+    }
+    .nav a{
+      color: var(--muted);
+      font-weight:800;
+      font-size:13px;
+      padding:9px 12px;
+      border-radius:999px;
+      border:1px solid transparent;
+      white-space:nowrap;
+      transition:.2s ease;
+    }
+    .nav a:hover{
+      background: rgba(34,197,94,.10);
+      border-color: rgba(34,197,94,.20);
+      color: #0b3d1b;
+    }
+
+    /* Hero */
+    header.hero{ padding:44px 0 18px; }
+    .hero-card{
+      border-radius: var(--radius2);
+      background: rgba(255,255,255,.88);
+      border:1px solid rgba(2,6,23,.08);
+      box-shadow: var(--shadow);
+      overflow:hidden;
+      position:relative;
+    }
+    .hero-inner{
+      display:grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap:16px;
+      padding:22px;
+      align-items:stretch;
+    }
+    @media (max-width: 920px){ .hero-inner{ grid-template-columns:1fr; } }
+    .hero-card:before{
+      content:"";
+      position:absolute; inset:-60px -60px auto auto;
+      width:240px; height:240px; border-radius:50%;
+      background: radial-gradient(circle at 30% 25%, rgba(34,197,94,.30), transparent 62%),
+                  radial-gradient(circle at 30% 30%, rgba(134,239,172,.40), transparent 60%);
+      pointer-events:none;
+      filter: blur(0px);
+    }
+    .badge{
+      display:inline-flex; align-items:center; gap:10px;
+      padding:8px 12px;
+      border-radius:999px;
+      background: rgba(34,197,94,.10);
+      border:1px solid rgba(34,197,94,.18);
+      color: #0b3d1b;
+      font-weight:900;
+      font-size:13px;
+    }
+    .badge .pill{
+      padding:4px 10px;
+      border-radius:999px;
+      background: rgba(34,197,94,.16);
+      border:1px solid rgba(34,197,94,.22);
+      font-size:12px;
+    }
+    h1{
+      margin:14px 0 10px;
+      font-size:44px;
+      line-height:1.06;
+      letter-spacing:-.8px;
+    }
+    @media (max-width: 520px){ h1{ font-size:36px; } }
+    .subtitle{
+      margin:0;
+      color: var(--muted);
+      font-weight:650;
+      font-size:16px;
+      line-height:1.7;
+      max-width: 70ch;
+    }
+    .meta{
+      display:flex; flex-wrap:wrap; gap:10px;
+      margin-top:16px;
+    }
+    .chip{
+      display:inline-flex; align-items:center; gap:8px;
+      padding:10px 12px;
+      border-radius:999px;
+      background: rgba(255,255,255,.70);
+      border:1px solid rgba(2,6,23,.08);
+      color: var(--muted);
+      font-weight:850;
+      font-size:13px;
+    }
+    .chip svg{ opacity:.85; }
+
+    /* Hero right */
+    .hero-side{
+      border-radius: var(--radius2);
+      background:
+        radial-gradient(1200px 300px at 20% 0%, rgba(34,197,94,.14), transparent 55%),
+        rgba(255,255,255,.82);
+      border:1px solid rgba(2,6,23,.08);
+      padding:18px;
+      display:flex;
+      flex-direction:column;
+      gap:12px;
+    }
+    .side-box{
+      border-radius: var(--radius);
+      background: rgba(255,255,255,.85);
+      border:1px solid rgba(2,6,23,.08);
+      padding:14px;
+    }
+    .side-box h3{
+      margin:0 0 10px;
+      font-size:14px;
+      letter-spacing:.2px;
+    }
+    .side-box ul{ margin:0; padding:0; list-style:none; display:grid; gap:10px; }
+    .side-box li{
+      display:flex; gap:10px; align-items:flex-start;
+      color: var(--muted);
+      font-weight:650;
+      line-height:1.55;
+      font-size:14px;
+    }
+    .check{
+      width:22px; height:22px; border-radius:8px;
+      background: rgba(34,197,94,.12);
+      border:1px solid rgba(34,197,94,.20);
+      display:inline-flex; align-items:center; justify-content:center;
+      flex: 0 0 auto;
+      margin-top:1px;
+    }
+
+    /* Sections */
+    section{ padding:16px 0; }
+    .card{
+      border-radius: var(--radius2);
+      background: rgba(255,255,255,.88);
+      border:1px solid rgba(2,6,23,.08);
+      box-shadow: 0 10px 35px rgba(2,6,23,.06);
+      padding:20px;
+    }
+    .section-title{
+      display:flex; align-items:flex-end; justify-content:space-between; gap:14px;
+      margin-bottom: 12px;
+      flex-wrap:wrap;
+    }
+    .section-title h2{
+      margin:0;
+      font-size:20px;
+      letter-spacing:-.2px;
+    }
+    .section-title p{
+      margin:0;
+      color: var(--muted2);
+      font-weight:650;
+      font-size:13px;
+    }
+
+    .cols{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:14px;
+    }
+    @media (max-width: 860px){ .cols{ grid-template-columns:1fr; } }
+
+    .mini{
+      border-radius: var(--radius);
+      background: rgba(34,197,94,.06);
+      border:1px solid rgba(34,197,94,.12);
+      padding:16px;
+    }
+    .mini.white{
+      background: rgba(255,255,255,.75);
+      border-color: rgba(2,6,23,.08);
+    }
+    .mini h4{ margin:0 0 10px; font-size:14px; }
+    .mini p{
+      margin:0;
+      color: var(--muted);
+      font-weight:650;
+      line-height:1.8;
+      font-size:14px;
+    }
+    .mini ul{
+      margin:10px 0 0;
+      padding-left: 18px;
+      color: var(--muted);
+      font-weight:650;
+      line-height:1.8;
+      font-size:14px;
+    }
+
+    /* TOC */
+    .toc{
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap:10px;
+      margin-top: 8px;
+    }
+    @media (max-width: 980px){ .toc{ grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 560px){ .toc{ grid-template-columns: 1fr; } }
+    .toc a{
+      display:flex; align-items:center; justify-content:space-between;
+      padding:12px 12px;
+      border-radius: 16px;
+      background: rgba(255,255,255,.82);
+      border:1px solid rgba(2,6,23,.08);
+      color: var(--muted);
+      font-weight:900;
+      font-size:13px;
+      transition:.18s ease;
+    }
+    .toc a:hover{
+      transform: translateY(-1px);
+      border-color: rgba(34,197,94,.24);
+      box-shadow: 0 10px 25px rgba(34,197,94,.10);
+      color:#0b3d1b;
+    }
+    .toc a span{
+      opacity:.9;
+      font-weight:950;
+      margin-left:10px;
+      text-align:right;
+      color: #0f172a;
+    }
+
+    /* Article typography */
+    article{ margin-top:10px; }
+    .chapter{
+      padding:18px;
+      border-radius: var(--radius2);
+      background: rgba(255,255,255,.90);
+      border:1px solid rgba(2,6,23,.08);
+      box-shadow: 0 8px 28px rgba(2,6,23,.05);
+      margin-top:14px;
+    }
+    .chapter h3{
+      margin:0 0 10px;
+      font-size:18px;
+      letter-spacing:-.2px;
+    }
+    .chapter .kicker{
+      display:inline-flex;
+      gap:10px;
+      align-items:center;
+      font-weight:900;
+      color:#0b3d1b;
+      background: rgba(34,197,94,.10);
+      border:1px solid rgba(34,197,94,.18);
+      padding:7px 12px;
+      border-radius:999px;
+      font-size:12px;
+      margin-bottom:10px;
+    }
+    .chapter p{
+      margin:10px 0;
+      color: var(--muted);
+      font-weight:650;
+      line-height:1.9;
+      font-size:14.5px;
+    }
+    .chapter ul{
+      margin:10px 0;
+      padding-left: 18px;
+      color: var(--muted);
+      font-weight:650;
+      line-height:1.9;
+      font-size:14.5px;
+    }
+    .worksheet{
+      margin-top:14px;
+      padding:14px;
+      border-radius: var(--radius);
+      background: rgba(34,197,94,.06);
+      border:1px dashed rgba(34,197,94,.28);
+    }
+    .worksheet strong{ display:block; margin-bottom:8px; }
+    .line{
+      height: 14px;
+      border-bottom: 1px solid rgba(2,6,23,.16);
+      margin: 10px 0;
+      opacity:.9;
+    }
+
+    /* Footer */
+    footer{ padding:24px 0 44px; }
+    .foot{
+      border-top:1px solid rgba(2,6,23,.10);
+      padding-top:16px;
+      display:flex;
+      justify-content:space-between;
+      gap:16px;
+      flex-wrap:wrap;
+      color: var(--muted2);
+      font-weight:650;
+      line-height:1.7;
+      font-size:13px;
+    }
+
+    /* Toast social proof */
+    .toast-wrap{
+      position:fixed;
+      left:16px;
+      bottom:16px;
+      z-index:80;
+      display:flex;
+      flex-direction:column;
+      gap:10px;
+      pointer-events:none;
+      max-width: min(420px, calc(100vw - 32px));
+    }
+    .toast{
+      pointer-events:none;
+      display:flex; gap:12px; align-items:flex-start;
+      padding:12px 12px;
+      border-radius: 16px;
+      background: rgba(255,255,255,.92);
+      border:1px solid rgba(2,6,23,.10);
+      box-shadow: 0 18px 55px rgba(2,6,23,.12);
+      transform: translateY(14px);
+      opacity:0;
+      transition: .35s ease;
+    }
+    .toast.show{ transform: translateY(0); opacity:1; }
+    .avatar{
+      width:38px; height:38px; border-radius:14px;
+      background:
+        radial-gradient(circle at 30% 25%, rgba(255,255,255,.75), transparent 56%),
+        linear-gradient(135deg, rgba(34,197,94,1), rgba(22,163,74,1));
+      border:1px solid rgba(2,6,23,.08);
+      flex:0 0 auto;
+    }
+    .t-body{ flex:1; min-width:0; }
+    .t-title{
+      margin:0;
+      font-weight:950;
+      font-size:13px;
+      letter-spacing:.1px;
+      color: rgba(15,23,42,.95);
+      white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
+    }
+    .t-sub{
+      margin:4px 0 0;
+      color: rgba(71,85,105,.95);
+      font-weight:750;
+      font-size:12px;
+      line-height:1.35;
+    }
+    .t-sub b{ color: rgba(15,23,42,.95); }
+    .t-meta{
+      margin-top:6px;
+      font-size:11px;
+      color: rgba(100,116,139,.95);
+      font-weight:850;
+      display:flex; gap:10px; align-items:center; flex-wrap:wrap;
+    }
+    .pulse{
+      width:8px; height:8px; border-radius:99px;
+      background: rgba(34,197,94,.95);
+      box-shadow: 0 0 0 0 rgba(34,197,94,.25);
+      animation: pulse 1.6s infinite;
+    }
+    @keyframes pulse{
+      0%{ box-shadow: 0 0 0 0 rgba(34,197,94,.25); }
+      70%{ box-shadow: 0 0 0 10px rgba(34,197,94,0); }
+      100%{ box-shadow: 0 0 0 0 rgba(34,197,94,0); }
+    }
+    @media (prefers-reduced-motion: reduce){
+      .pulse{ animation:none; }
+      .toast{ transition:none; }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- TOPBAR -->
+  <div class="topbar">
+    <div class="container">
+      <div class="row">
+        <div class="brand">
+          <div class="logo" aria-hidden="true"></div>
+          <div>
+            <strong>BRANDING AR MASTERY</strong>
+            <small>Versi Web • © 2026</small>
+          </div>
+        </div>
+
+        <nav class="nav" aria-label="Navigasi">
+          <a href="#hakcipta">Hak Cipta</a>
+          <a href="#pengantar">Kata Pengantar</a>
+          <a href="#daftarisi">Daftar Isi</a>
+          <a href="#bab">Bab</a>
+          <a href="#bonus">Bonus</a>
+          <a href="#penutup">Penutup</a>
+        </nav>
+      </div>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="container">
+      <div class="hero-card">
+        <div class="hero-inner">
+          <div>
+            <div class="badge">
+              <span class="pill">EBOOK</span>
+              <span>Panduan Produk Digital untuk Pemula</span>
+            </div>
+
+            <h1>DARI NOL KE JUTAAN</h1>
+            <p class="subtitle">
+              Panduan Jualan Produk Digital untuk Pemula Tanpa Modal & Tanpa Website
+            </p>
+
+            <div class="meta">
+              <div class="chip" title="Penulis">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M12 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+                Penulis: <span style="color:#0f172a;font-weight:950;">Ahmad Rosidi</span>
+              </div>
+
+              <div class="chip" title="Brand">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+                Brand: <span style="color:#0f172a;font-weight:950;">BRANDING AR MASTERY</span>
+              </div>
+
+              <div class="chip" title="Hak cipta">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6Z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M14 2v6h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+                © 2026
+              </div>
+            </div>
+          </div>
+
+          <aside class="hero-side" aria-label="Ringkasan">
+            <div class="side-box">
+              <h3>Gambaran Isi</h3>
+              <ul>
+                <li><span class="check" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span> Era baru penghasilan digital</li>
+                <li><span class="check" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span> Mindset + validasi ide yang punya pasar</li>
+                <li><span class="check" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span> Sistem penjualan tanpa website</li>
+                <li><span class="check" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span> Mesin traffic + copywriting</li>
+              </ul>
+            </div>
+
+            <div class="side-box">
+              <h3>Format</h3>
+              <ul>
+                <li><span class="check" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span> Teks bab + worksheet</li>
+                <li><span class="check" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span> Bonus checklist printable</li>
+                <li><span class="check" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span> Deklarasi komitmen 30 hari</li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HAK CIPTA -->
+    <section id="hakcipta">
+      <div class="card">
+        <div class="section-title">
+          <h2>Halaman Hak Cipta</h2>
+          <p>© 2026 Ahmad Rosidi</p>
+        </div>
+        <div class="mini white">
+          <p><b>© 2026 Ahmad Rosidi</b><br/>Diterbitkan oleh <b>BRANDING AR MASTERY</b></p>
+          <p style="margin-top:10px">
+            Seluruh isi buku ini dilindungi undang-undang hak cipta.
+            Dilarang memperbanyak, menyebarluaskan, atau menjual ulang sebagian maupun seluruh isi buku ini
+            tanpa izin tertulis dari penulis.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- KATA PENGANTAR -->
+    <section id="pengantar">
+      <div class="card">
+        <div class="section-title">
+          <h2>Kata Pengantar</h2>
+          <p>Dunia berubah.</p>
+        </div>
+        <div class="mini">
+          <p>Dunia berubah.</p>
+          <p>
+            Dulu, untuk menghasilkan uang kamu butuh toko, stok barang, dan modal besar.
+            Sekarang, cukup dengan satu file digital, kamu bisa membangun aset yang dijual berkali-kali.
+          </p>
+          <p>
+            Namun kenyataannya, banyak orang tetap tidak mulai.
+            Bukan karena tidak mampu. Tapi karena bingung.
+          </p>
+          <p>
+            Buku ini dibuat untuk menghilangkan kebingungan itu.
+            Jika kamu membaca sampai selesai dan benar-benar mengisi setiap worksheet di dalamnya,
+            kamu tidak hanya akan memahami teori — kamu akan punya sistem.
+          </p>
+          <p>
+            Dan sistem itulah yang membawa seseorang dari nol… ke jutaan.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- DAFTAR ISI -->
+    <section id="daftarisi">
+      <div class="card">
+        <div class="section-title">
+          <h2>Daftar Isi</h2>
+          <p>Ringkasan bab & bonus</p>
+        </div>
+
+        <div class="toc" aria-label="Daftar isi">
+          <a href="#bab1">Bab 1 <span>Era Baru Penghasilan Digital</span></a>
+          <a href="#bab2">Bab 2 <span>Mindset Pebisnis Produk Digital</span></a>
+          <a href="#bab3">Bab 3 <span>Menemukan Ide yang Punya Pasar</span></a>
+          <a href="#bab4">Bab 4 <span>Validasi: Jangan Buat Produk yang Tidak Laku</span></a>
+          <a href="#bab5">Bab 5 <span>Merancang Produk yang Bernilai Tinggi</span></a>
+          <a href="#bab6">Bab 6 <span>Strategi Harga untuk Pemula</span></a>
+          <a href="#bab7">Bab 7 <span>Sistem Penjualan Tanpa Website</span></a>
+          <a href="#bab8">Bab 8 <span>Mesin Traffic: Strategi Konten Organik</span></a>
+          <a href="#bab9">Bab 9 <span>Copywriting yang Closing</span></a>
+          <a href="#bab10">Bab 10 <span>Studi Kasus Nyata & Angka Realistis</span></a>
+          <a href="#bab11">Bab 11 <span>Simulasi Target 5–10 Juta per Bulan</span></a>
+          <a href="#bab12">Bab 12 <span>Kesalahan Fatal yang Harus Dihindari</span></a>
+          <a href="#bab13">Bab 13 <span>Blueprint 30 Hari Menuju Penjualan Pertama</span></a>
+          <a href="#bonus">Bonus <span>Checklist Printable</span></a>
+          <a href="#bonus">Bonus <span>Deklarasi Komitmen 30 Hari</span></a>
+          <a href="#penutup">Penutup <span>Mulai Sekarang</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAB (FULL TEXT FROM YOUR SUMMARY) -->
+    <section id="bab">
+      <div class="card">
+        <div class="section-title">
+          <h2>Isi Buku</h2>
+          <p>Bab 1–13 + bonus</p>
+        </div>
+
+        <article>
+          <div class="chapter" id="bab1">
+            <div class="kicker">BAB 1 • Era Baru Penghasilan Digital</div>
+            <p>Produk digital adalah produk tanpa bentuk fisik yang dikirim secara online.</p>
+            <p>Contohnya:</p>
+            <ul>
+              <li>E-book</li>
+              <li>Template Canva</li>
+              <li>Template Notion</li>
+              <li>Video course</li>
+              <li>Spreadsheet keuangan</li>
+            </ul>
+            <p>Kenapa ini peluang besar?</p>
+            <ul>
+              <li>✔ Tidak perlu stok barang</li>
+              <li>✔ Tidak perlu kirim manual</li>
+              <li>✔ Sekali buat bisa dijual berkali-kali</li>
+              <li>✔ Margin tinggi</li>
+              <li>✔ Bisa dikerjakan dari rumah</li>
+            </ul>
+            <p><b>Contoh realistis:</b></p>
+            <p>Harga produk: Rp39.000<br/>Terjual 100 kali → Rp3.900.000<br/>Biaya produksi ulang → Rp0</p>
+            <p>Itulah kekuatan produk digital.</p>
+
+            <div class="worksheet">
+              <strong>📌 Worksheet Bab 1</strong>
+              <p>Target penghasilan 3 bulan ke depan:</p>
+              <div class="line"></div><div class="line"></div>
+              <p>Berapa harga produk pertamamu?</p>
+              <div class="line"></div><div class="line"></div>
+            </div>
+          </div>
+
+          <div class="chapter" id="bab2">
+            <div class="kicker">BAB 2 • Mindset Pebisnis Produk Digital</div>
+            <p>Masalah terbesar pemula bukan skill.</p>
+            <p>Masalahnya:</p>
+            <ul>
+              <li>Takut mulai</li>
+              <li>Perfeksionis</li>
+              <li>Overthinking</li>
+            </ul>
+            <p>Bisnis digital = Uji → Evaluasi → Perbaiki → Ulangi</p>
+            <p>Semakin cepat kamu menguji, semakin cepat kamu belajar.</p>
+
+            <div class="worksheet">
+              <strong>📌 Worksheet Bab 2</strong>
+              <p>Komitmen 30 hari saya:</p>
+              <div class="line"></div><div class="line"></div>
+            </div>
+          </div>
+
+          <div class="chapter" id="bab3">
+            <div class="kicker">BAB 3 • Menemukan Ide yang Punya Pasar</div>
+            <p>Rumus sederhana:</p>
+            <p><b>Skill + Masalah orang = Produk digital</b></p>
+            <p>Semakin spesifik, semakin mudah menjual.</p>
+
+            <div class="worksheet">
+              <strong>📌 Worksheet Bab 3</strong>
+              <p>Skill utama saya:</p>
+              <div class="line"></div><div class="line"></div>
+              <p>Masalah audiens saya:</p>
+              <div class="line"></div><div class="line"></div>
+              <p>Solusi spesifik yang akan saya buat:</p>
+              <div class="line"></div><div class="line"></div>
+            </div>
+          </div>
+
+          <div class="chapter" id="bab4">
+            <div class="kicker">BAB 4 • Validasi: Jangan Buat Produk yang Tidak Laku</div>
+            <p>Buat 3–5 konten edukasi. Tawarkan pre-order. Lihat respon.</p>
+            <p>Kalau ada minat → lanjutkan. Kalau sepi → ubah angle.</p>
+
+            <div class="worksheet">
+              <strong>📌 Worksheet Bab 4</strong>
+              <p>3 ide konten validasi:</p>
+              <div class="line"></div><div class="line"></div><div class="line"></div>
+            </div>
+          </div>
+
+          <div class="chapter" id="bab5">
+            <div class="kicker">BAB 5 • Merancang Produk yang Bernilai Tinggi</div>
+            <p>Struktur produk yang menjual:</p>
+            <ul>
+              <li>Masalah</li>
+              <li>Dampak</li>
+              <li>Solusi langkah demi langkah</li>
+              <li>Contoh</li>
+              <li>Checklist</li>
+            </ul>
+            <p>Orang membeli hasil, bukan halaman.</p>
+
+            <div class="worksheet">
+              <strong>📌 Worksheet Bab 5</strong>
+              <p>Judul produk saya:</p>
+              <div class="line"></div><div class="line"></div>
+              <p>Langkah utama dalam produk:</p>
+              <div class="line"></div><div class="line"></div><div class="line"></div>
+            </div>
+          </div>
+
+          <div class="chapter" id="bab6">
+            <div class="kicker">BAB 6 • Strategi Harga untuk Pemula</div>
+            <p>Harga awal: Rp19.000–Rp49.000</p>
+            <p>Tujuan: dapat pembeli pertama & testimoni.</p>
+            <p>Harga naik seiring trust.</p>
+
+            <div class="worksheet">
+              <strong>📌 Worksheet Bab 6</strong>
+              <p>Harga produk: Rp................</p>
+              <div class="line"></div>
+              <p>Target pembeli per bulan: ............</p>
+              <div class="line"></div>
+            </div>
+          </div>
+
+          <div class="chapter" id="bab7">
+            <div class="kicker">BAB 7 • Sistem Penjualan Tanpa Website</div>
+            <p>Alur sederhana:</p>
+            <p><b>Konten → Link Bio → Halaman Produk → Checkout</b></p>
+            <p>Fokus:</p>
+            <ul>
+              <li>Judul kuat</li>
+              <li>Manfaat jelas</li>
+              <li>CTA tegas</li>
+            </ul>
+
+            <div class="worksheet">
+              <strong>📌 Worksheet Bab 7</strong>
+              <p>Judul halaman produk saya:</p>
+              <div class="line"></div><div class="line"></div>
+              <p>CTA saya:</p>
+              <div class="line"></div><div class="line"></div>
+            </div>
+          </div>
+
+          <div class="chapter" id="bab8">
+            <div class="kicker">BAB 8 • Mesin Traffic: Strategi Konten Organik</div>
+            <p>3 tipe konten:</p>
+            <ul>
+              <li>Edukasi</li>
+              <li>Storytelling</li>
+              <li>Soft selling</li>
+            </ul>
+            <p>Konsisten 30 hari.</p>
+
+            <div class="worksheet">
+              <strong>📌 Worksheet Bab 8</strong>
+              <p>Rencana 7 hari konten:</p>
+              <p>Hari 1: ....................</p><div class="line"></div>
+              <p>Hari 2: ....................</p><div class="line"></div>
+              <p>Hari 3: ....................</p><div class="line"></div>
+            </div>
+          </div>
+
+          <div class="chapter" id="bab9">
+            <div class="kicker">BAB 9 • Copywriting yang Closing</div>
+            <p>Formula:</p>
+            <p><b>Masalah → Dampak → Solusi → Bukti → CTA</b></p>
+            <p>Fokus manfaat, bukan fitur.</p>
+
+            <div class="worksheet">
+              <strong>📌 Worksheet Bab 9</strong>
+              <p>Masalah audiens:</p>
+              <div class="line"></div><div class="line"></div>
+              <p>CTA saya:</p>
+              <div class="line"></div><div class="line"></div>
+            </div>
+          </div>
+
+          <div class="chapter" id="bab10">
+            <div class="kicker">BAB 10 • Studi Kasus Nyata</div>
+            <p><b>Rina:</b> 97 × Rp29.000 = Rp2.813.000 (30 hari)</p>
+            <p><b>Andi:</b> Total omzet = Rp11.605.000/bulan</p>
+            <p><b>Fajar:</b> 142 × Rp49.000 = Rp6.958.000</p>
+            <p><b>Pelajaran:</b> Spesifik selalu menang.</p>
+          </div>
+
+          <div class="chapter" id="bab11">
+            <div class="kicker">BAB 11 • Simulasi Target 5–10 Juta/Bulan</div>
+            <p>5 penjualan/hari × Rp39.000</p>
+            <p>= Rp195.000/hari</p>
+            <p>= Rp5.850.000/bulan</p>
+            <p>Hanya butuh 5 orang per hari.</p>
+
+            <div class="worksheet">
+              <strong>📌 Worksheet Bab 11</strong>
+              <p>Target omzet: Rp................</p><div class="line"></div>
+              <p>Harga produk: Rp................</p><div class="line"></div>
+              <p>Pembeli per hari yang dibutuhkan: ........</p><div class="line"></div>
+            </div>
+          </div>
+
+          <div class="chapter" id="bab12">
+            <div class="kicker">BAB 12 • Kesalahan Fatal</div>
+            <ul>
+              <li>Perfeksionis</li>
+              <li>Tidak konsisten</li>
+              <li>Menyerah terlalu cepat</li>
+              <li>Fokus desain, bukan marketing</li>
+            </ul>
+            <p><b>Marketing &gt; Produk sempurna</b></p>
+          </div>
+
+          <div class="chapter" id="bab13">
+            <div class="kicker">BAB 13 • Blueprint 30 Hari</div>
+            <p>Minggu 1 → Buat produk</p>
+            <p>Minggu 2 → Upload & konten</p>
+            <p>Minggu 3 → Evaluasi</p>
+            <p>Minggu 4 → Optimasi</p>
+            <p>Eksekusi lebih penting daripada teori.</p>
+          </div>
+
+          <div class="chapter" id="bonus">
+            <div class="kicker">BONUS • Checklist Printable</div>
+            <ul>
+              <li>☐ Sudah tentukan niche</li>
+              <li>☐ Sudah validasi konten</li>
+              <li>☐ Sudah buat produk</li>
+              <li>☐ Sudah upload</li>
+              <li>☐ Sudah buat 10 konten</li>
+              <li>☐ Sudah minta testimoni</li>
+            </ul>
+
+            <div class="worksheet" style="margin-top:14px;">
+              <strong>DEKLARASI KOMITMEN 30 HARI</strong>
+              <p>Saya, ______________________ berkomitmen menjalankan blueprint ini selama 30 hari tanpa berhenti.</p>
+              <p>Tanggal mulai: ____________</p>
+              <p>Tanda tangan: _____________</p>
+            </div>
+
+            <div class="mini white" style="margin-top:14px;">
+              <h4>Strategi Naik Harga ke 99–149 Ribu</h4>
+              <ul>
+                <li>Tambahkan bonus</li>
+                <li>Tambahkan studi kasus detail</li>
+                <li>Tambahkan worksheet lengkap</li>
+                <li>Tambahkan video pendukung</li>
+                <li>Gunakan positioning “Blueprint Sistem”</li>
+                <li>Naikkan harga setelah: ✔ Ada 50+ pembeli ✔ Ada testimoni ✔ Ada bukti hasil</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="chapter" id="penutup">
+            <div class="kicker">PENUTUP</div>
+            <p>Dari nol ke jutaan bukan tentang keberuntungan.</p>
+            <p>Tapi tentang:</p>
+            <ul>
+              <li>Spesifik</li>
+              <li>Konsisten</li>
+              <li>Terus memperbaiki</li>
+            </ul>
+            <p>Mulai sekarang.</p>
+            <p style="margin-top:14px;">—<br/>Ahmad Rosidi<br/><b>BRANDING AR MASTERY</b></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <footer>
+      <div class="foot">
+        <div style="display:flex;align-items:center;gap:10px;">
+          <div class="logo" aria-hidden="true"></div>
+          <div>
+            <div style="font-weight:950;color:#0f172a;">BRANDING AR MASTERY</div>
+            <div>Dokumen web • © 2026</div>
+          </div>
+        </div>
+        <div style="max-width:72ch;">
+          © 2026 Ahmad Rosidi. Seluruh isi dilindungi hak cipta. Dilarang memperbanyak, menyebarluaskan, atau menjual ulang tanpa izin tertulis.
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- TOAST AREA (random social proof) -->
+  <div class="toast-wrap" id="toastWrap" aria-live="polite" aria-atomic="true"></div>
+
+  <script>
+    // Random social proof toast (simulasi)
+    const toastWrap = document.getElementById("toastWrap");
+
+    const NAMES = [
+      "Aulia","Nabila","Rizky","Dimas","Fahmi","Siti","Dewi","Rina","Andi","Fajar",
+      "Hana","Putri","Bagas","Ilham","Adit","Sarah","Nanda","Tika","Arif","Ayu",
+      "Rafi","Zahra","Kevin","Nisa","Yuni","Farhan","Lina","Bima","Raka","Dinda"
+    ];
+    const CITIES = [
+      "Jakarta","Bandung","Surabaya","Yogyakarta","Semarang","Malang","Medan","Makassar",
+      "Depok","Bogor","Bekasi","Tangerang","Palembang","Bali","Batam","Pontianak","Samarinda","Padang"
+    ];
+    const PRODUCTS = [
+      "DARI NOL KE JUTAAN",
+      "Panduan Produk Digital",
+      "Ebook + Worksheet"
+    ];
+
+    function rand(arr){ return arr[Math.floor(Math.random()*arr.length)]; }
+    function randInt(min,max){ return Math.floor(Math.random()*(max-min+1))+min; }
+
+    function timeAgo(){
+      const n = randInt(0, 12);
+      if(n <= 1) return "baru saja";
+      if(n <= 3) return "1 menit lalu";
+      return `${randInt(2, 9)} menit lalu`;
+    }
+    function maskName(name){
+      if(name.length <= 3) return name[0] + "***";
+      const first = name.slice(0,2);
+      const last = name.slice(-1);
+      return `${first}***${last}`;
+    }
+
+    function createToast(){
+      const name = rand(NAMES);
+      const city = rand(CITIES);
+      const product = rand(PRODUCTS);
+
+      const toast = document.createElement("div");
+      toast.className = "toast";
+      toast.innerHTML = `
+        <div class="avatar" aria-hidden="true"></div>
+        <div class="t-body">
+          <p class="t-title">Aktivitas terbaru ✅</p>
+          <p class="t-sub"><b>${maskName(name)}</b> dari <b>${city}</b> membeli <b>${product}</b>.</p>
+          <div class="t-meta"><span class="pulse" aria-hidden="true"></span> ${timeAgo()}</div>
+        </div>
+      `;
+
+      toastWrap.appendChild(toast);
+      requestAnimationFrame(() => toast.classList.add("show"));
+
+      const life = randInt(5200, 8600);
+      setTimeout(() => {
+        toast.classList.remove("show");
+        setTimeout(() => toast.remove(), 450);
+      }, life);
+    }
+
+    // Start random toasts
+    const prefersReduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if(!prefersReduced){
+      setTimeout(() => {
+        createToast();
+        (function loop(){
+          const delay = randInt(6500, 13000);
+          setTimeout(() => { createToast(); loop(); }, delay);
+        })();
+      }, 2400);
+    }
+  </script>
+</body>
+</html>
